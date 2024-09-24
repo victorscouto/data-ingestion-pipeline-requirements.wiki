@@ -41,8 +41,9 @@ Algumas das topologias mais comuns incluem:
 
 A escolha da topologia de dados adequada depende das necessidades específicas de cada aplicação. É importante considerar os requisitos de desempenho, escalabilidade, custo e complexidade ao tomar essa decisão.
 
-Em resumo, as topologias de dados em big data são fundamentais para lidar com a crescente quantidade de dados gerados pelas empresas. Ao entender os diferentes tipos de topologias e seus benefícios, você poderá escolher a solução mais adequada para suas necessidades.
-Gostaria de explorar algum desses tópicos com mais profundidade?
+Em resumo, as topologias de dados em big data são fundamentais para lidar com a crescente quantidade de dados gerados pelas empresas. 
+
+Ao entender os diferentes tipos de topologias e seus benefícios, você poderá escolher a solução mais adequada para suas necessidades.
 
 ## Possíveis tópicos para aprofundamento:
  * Comparação entre Hadoop e Spark
