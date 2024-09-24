@@ -43,7 +43,7 @@ Queremos construir um pipeline na AWS que capture dados em tempo real, processe-
 
 ## Exemplo de Código (PySpark)
 
-'''python
+```python
 from pyspark import SparkContext
 from pyspark.streaming import StreamingContext
 from pyspark.sql import SQLContext
@@ -68,7 +68,7 @@ kinesis_stream.foreachRDD(process_function)
 
 ssc.start()
 ssc.awaitTermination()
-'''
+```
 
 Este é apenas um exemplo básico. A implementação real dependerá das suas necessidades específicas.
 
