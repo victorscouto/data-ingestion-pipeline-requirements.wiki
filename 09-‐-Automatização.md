@@ -28,6 +28,7 @@ Outras Questões:
  * Como será garantida a reprodutibilidade das execuções da pipeline?
  * Como será gerenciada a versão das tarefas e do pipeline?
  * Como será facilitada a colaboração entre os membros da equipe na construção e manutenção da pipeline?
+
 Conceitos importantes a considerar:
  * Orquestrador: Ferramenta que coordena a execução de um conjunto de tarefas.
  * DAG (Directed Acyclic Graph): Representação gráfica de um fluxo de trabalho, onde as tarefas são organizadas em nós e as dependências entre elas são representadas por arestas.
