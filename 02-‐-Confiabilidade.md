@@ -34,6 +34,7 @@ Segurança:
 Outras Questões:
  * Qual o nível de serviço (SLA) esperado para a disponibilidade da pipeline?
  * Como será gerenciada a evolução da pipeline ao longo do tempo?
+
 Lembre-se: A confiabilidade é um aspecto fundamental de qualquer pipeline de dados. Ao responder a essas perguntas, você poderá definir as melhores práticas para garantir que os dados sejam processados de forma precisa e consistente, mesmo em face de falhas e desafios inesperados.
 
 Conceitos importantes a considerar:
